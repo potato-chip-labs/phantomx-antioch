@@ -1,0 +1,51 @@
+{
+  "params": {
+    "task": "stand",
+    "terrain": "flat",
+    "period_s": 1.2,
+    "duration_s": 8.0,
+    "record_video": false
+  },
+  "outcome": "passed",
+  "results": {
+    "dofs": 18,
+    "task": "stand",
+    "model": "PhantomX",
+    "checks": [
+      {
+        "detail": "",
+        "passed": true,
+        "criterion": "upright throughout (tilt under 30 deg)"
+      },
+      {
+        "detail": "",
+        "passed": true,
+        "criterion": "body supported (height above 0.09 m)"
+      },
+      {
+        "detail": "",
+        "passed": true,
+        "criterion": "joints track (RMSE below 0.30 rad)"
+      },
+      {
+        "detail": "",
+        "passed": true,
+        "criterion": "holds position (drift under 0.02 m)"
+      }
+    ],
+    "samples": 193,
+    "terrain": "flat",
+    "period_s": 1.2,
+    "forward_m": -7.593496320623672e-07,
+    "lateral_m": 5.395145876718743e-07,
+    "duration_s": 8.0,
+    "max_tilt_deg": 0.01978234015405178,
+    "max_xy_drift_m": 2.8401152576407185e-06,
+    "yaw_change_deg": -6.92234025336802e-05,
+    "forward_speed_m_s": -9.49187040077959e-08,
+    "max_abs_lateral_m": 1.1717485222106916e-06,
+    "min_base_height_m": 0.1734635978937149,
+    "joint_tracking_rmse_rad": 0.006009072996675968
+  },
+  "sdk_version": "0.5.748"
+}

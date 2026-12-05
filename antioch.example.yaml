@@ -1,0 +1,17 @@
+schema_version: 6
+id: phantomx-REPLACE-WITH-UNIQUE-ID
+name: PhantomX hexapod
+organization_id: YOUR_ORGANIZATION_ID
+scenario_paths: [sim]
+services:
+  sim:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    resources:
+      gpu: rtx-pro-6000
+    sync:
+      - source: so101
+        target: /workspace/project/so101
+      - source: sim
+        target: /workspace/project/sim

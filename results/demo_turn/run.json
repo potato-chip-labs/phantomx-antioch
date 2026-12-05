@@ -1,0 +1,66 @@
+{
+  "params": {
+    "task": "turn_left",
+    "terrain": "flat",
+    "period_s": 1.2,
+    "duration_s": 8.0,
+    "debug_stalls": false,
+    "record_video": true,
+    "sill_height_m": 0.012
+  },
+  "outcome": "passed",
+  "results": {
+    "dofs": 18,
+    "task": "turn_left",
+    "model": "PhantomX",
+    "checks": [
+      {
+        "detail": "",
+        "passed": true,
+        "criterion": "upright throughout (tilt under 30 deg)"
+      },
+      {
+        "detail": "",
+        "passed": true,
+        "criterion": "body supported (height above 0.09 m)"
+      },
+      {
+        "detail": "",
+        "passed": true,
+        "criterion": "joints track (RMSE below 0.30 rad)"
+      },
+      {
+        "detail": "",
+        "passed": true,
+        "criterion": "turns left (mean yaw rate above 3 deg/s)"
+      },
+      {
+        "detail": "",
+        "passed": true,
+        "criterion": "turn center drift under 0.15 m"
+      },
+      {
+        "detail": "192 valid frames from 192 captures, 192 expected",
+        "passed": true,
+        "criterion": "every scheduled RGB frame exported"
+      }
+    ],
+    "samples": 193,
+    "terrain": "flat",
+    "period_s": 1.2,
+    "forward_m": -0.003134246449917555,
+    "lateral_m": -0.0018061345908790827,
+    "camera_fps": 24,
+    "duration_s": 8.0,
+    "max_tilt_deg": 0.45023953914642334,
+    "camera_frames": 192,
+    "camera_samples": 192,
+    "max_xy_drift_m": 0.005509554408490658,
+    "yaw_change_deg": 143.7460174560547,
+    "forward_speed_m_s": -0.00039178080623969436,
+    "max_abs_lateral_m": 0.0036204811185598373,
+    "min_base_height_m": 0.1721234768629074,
+    "joint_tracking_rmse_rad": 0.021772978827357292
+  },
+  "sdk_version": "0.5.748"
+}

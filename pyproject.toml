@@ -1,0 +1,5 @@
+[project]
+name = "phantomx-antioch"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = ["antioch-sim[isaac-sim]==0.6.21", "numpy>=2,<3"]

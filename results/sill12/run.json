@@ -1,0 +1,87 @@
+{
+  "params": {
+    "task": "forward",
+    "terrain": "threshold",
+    "period_s": 1.2,
+    "duration_s": 11.0,
+    "debug_stalls": false,
+    "record_video": true,
+    "sill_height_m": 0.012
+  },
+  "outcome": "passed",
+  "results": {
+    "dofs": 18,
+    "task": "forward",
+    "model": "PhantomX",
+    "checks": [
+      {
+        "detail": "",
+        "passed": true,
+        "criterion": "upright throughout (tilt under 30 deg)"
+      },
+      {
+        "detail": "",
+        "passed": true,
+        "criterion": "body supported (height above 0.09 m)"
+      },
+      {
+        "detail": "",
+        "passed": true,
+        "criterion": "joints track (RMSE below 0.30 rad)"
+      },
+      {
+        "detail": "",
+        "passed": true,
+        "criterion": "walks in commanded direction (over 0.02 m/s)"
+      },
+      {
+        "detail": "",
+        "passed": true,
+        "criterion": "stays in lane (lateral error under 0.10 m)"
+      },
+      {
+        "detail": "",
+        "passed": true,
+        "criterion": "entire robot starts before sill"
+      },
+      {
+        "detail": "",
+        "passed": true,
+        "criterion": "entire robot clears far edge of sill"
+      },
+      {
+        "detail": "",
+        "passed": true,
+        "criterion": "crosses between sill endpoints"
+      },
+      {
+        "detail": "264 valid frames from 264 captures, 264 expected",
+        "passed": true,
+        "criterion": "every scheduled RGB frame exported"
+      }
+    ],
+    "samples": 265,
+    "terrain": "threshold",
+    "period_s": 1.2,
+    "forward_m": 0.8506725430488586,
+    "lateral_m": -0.05560559406876564,
+    "camera_fps": 24,
+    "duration_s": 11.0,
+    "max_tilt_deg": 1.4350414276123047,
+    "sill_far_x_m": 0.38,
+    "camera_frames": 264,
+    "sill_height_m": 0.012,
+    "sill_near_x_m": 0.32,
+    "camera_samples": 264,
+    "max_xy_drift_m": 0.8524880409240723,
+    "yaw_change_deg": -5.005340576171875,
+    "forward_speed_m_s": 0.07733386754989624,
+    "max_abs_lateral_m": 0.05560559406876564,
+    "min_base_height_m": 0.17254047095775604,
+    "initial_gap_to_sill_m": 0.07445591039688071,
+    "joint_tracking_rmse_rad": 0.023266762495040894,
+    "minimum_sill_side_margin_m": 0.33353516342994377,
+    "final_clearance_past_sill_m": 0.21342218395326418
+  },
+  "sdk_version": "0.5.748"
+}
